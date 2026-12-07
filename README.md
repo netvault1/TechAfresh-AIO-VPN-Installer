@@ -71,7 +71,7 @@ menu
 | **OpenSSH** | 22 |
 | **Dropbear** | 109, 143 |
 | **Stunnel4 SSL** | 443, 447, 777 |
-| **SlowDNS** | 53 (UDP) |
+| **SlowDNS** | 22, 80, 53, 443 |
 | **SSH WS** | 80 (HTTP), 443 (TLS) |
 | **OpenVPN TCP** | 443, 1194 |
 | **OpenVPN UDP** | 1195 |
@@ -81,5 +81,6 @@ menu
 | **XRAY Vless TLS & Non** | 443, 80 |
 | **XRAY Trojan TLS & Non** | 443, 80 |
 
-## Telegram License Bot 💚 
-Register unlimited IP addresses via our Telegram Bot <a href="https://t.me/@TechAfreshAuthBot">@TechAfreshAuthBot
+## Telegram License Bot 💚
+
+Register unlimited IP addresses easily through our Telegram Bot: [@TechAfreshAuthBot](https://t.me/TechAfreshAuthBot)
