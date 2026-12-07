@@ -83,4 +83,4 @@ menu
 
 ## Telegram License Bot 💚
 
-Register unlimited IP addresses easily through our Telegram Bot: [@TechAfreshAuthBot](https://t.me/TechAfreshAuthBot)
+Register multiple VPS IP addresses and manage authorization directly via [@TechAfreshAuthBot](https://t.me/TechAfreshAuthBot).
