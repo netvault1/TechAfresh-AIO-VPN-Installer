@@ -80,3 +80,6 @@ menu
 | **XRAY Vmess TLS & Non** | 443, 80 |
 | **XRAY Vless TLS & Non** | 443, 80 |
 | **XRAY Trojan TLS & Non** | 443, 80 |
+
+## Telegram License Bot 💚 
+Register unlimited IP addresses via our Telegram Bot <a href="https://t.me/@TechAfreshAuthBot">@TechAfreshAuthBot
